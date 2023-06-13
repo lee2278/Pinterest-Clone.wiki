@@ -1,5 +1,8 @@
 # Wireframes
 
+## Splash Page
+<img width="716" alt="image" src="https://github.com/lee2278/Pinterest-Clone/assets/53248578/a49f3625-dd7a-454c-8f5d-598fb4365149">
+
 ## Sign-up Page
 <img width="366" alt="image" src="https://github.com/lee2278/Pinterest-Clone/assets/53248578/199cca29-faa2-440f-bf46-11a255cc87fe">
 
