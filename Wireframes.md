@@ -14,6 +14,10 @@
 
 <img width="598" alt="image" src="https://github.com/lee2278/Pinterest-Clone/assets/53248578/d1805ca5-1e9c-4a76-9087-e11093c93f83">
 
-## Edit a Pin
+## Edit a Pin Modal
 
 <img width="574" alt="image" src="https://github.com/lee2278/Pinterest-Clone/assets/53248578/b3622b0a-b51a-4cf3-a4ab-189393868725">
+
+## Delete a Pin Modal
+
+<img width="481" alt="image" src="https://github.com/lee2278/Pinterest-Clone/assets/53248578/26baef90-6877-4ea7-8820-ded9ff63e091">
