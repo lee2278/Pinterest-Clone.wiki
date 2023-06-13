@@ -13,3 +13,7 @@
 ## Create a Pin
 
 <img width="598" alt="image" src="https://github.com/lee2278/Pinterest-Clone/assets/53248578/d1805ca5-1e9c-4a76-9087-e11093c93f83">
+
+## Edit a Pin
+
+<img width="574" alt="image" src="https://github.com/lee2278/Pinterest-Clone/assets/53248578/b3622b0a-b51a-4cf3-a4ab-189393868725">
