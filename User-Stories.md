@@ -11,6 +11,9 @@ As a logged in user, when I go to /username/pins:
 When I go to /username/created:
 * I am able to see all the pins I have created
 
+When I am logged in and go to the home page:
+* I am able to see all the pins in existence even if they are created by other users
+
 ### Update Pins
 As a logged in user, when I go to /username/created:
 * I am able to see the pins I've created and upon clicking an edit button on a pin, I am able to update title or description of the pin I've created
