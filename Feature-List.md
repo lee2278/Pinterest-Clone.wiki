@@ -26,9 +26,11 @@ Upon logging in:
   * Users can remove their previous likes
 
 # Future Features
+
 ## 5. Followings
   * Users can follow other users
   * Users can unfollow other users
+
 ## 6. Profile
   * Users can make a public profile page and introduce themselves and their interests.
   * Users can update their profile page with an image or update their introductions.
