@@ -1,4 +1,4 @@
-# Feature List
+# MVP Feature List
 
 ## 1. Pins
 Upon logging in:
