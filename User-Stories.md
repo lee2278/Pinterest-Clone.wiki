@@ -3,7 +3,7 @@
 ### Sign up
 As an unregistered and unauthorized user, I want be able to sign up as a user with a sign-up form.
 When I'm on the /signup page:
-* I'd like to be able to enter in my email, username, and password of my choice
+* I'd like to be able to enter in my email and password of my choice
 * Upon successful completion of the form with valid inputs, I would like to be logged in to the website so I can test out site functionality
 
 When I enter invalid data on the sign-up form:
@@ -19,6 +19,12 @@ When I'm on the /login page:
 When I enter invalid data on the log-in form:
 * I'd like to be notified of any validation errors.
 * I'd also like the form to stay pre-populated with the inputs that were valid aside from the password, so I can refill only the sections that had invalid entries
+
+### Demo User
+As an unregistered and unauthorized user, I'd like to find a demo user button on the login page to allow me to visit the site as a guest without signing up or logging in
+When I'm on the /login page:
+* Clicking on the Demo User button allows me to access to the site as a normal user.
+* By logging in as a Demo user I can test the site functionality without needing to enter any credentials.
 
 ### Create Pins
 As a logged in user, when I go to /pin-maker:
