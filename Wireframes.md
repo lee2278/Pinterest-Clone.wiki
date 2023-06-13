@@ -3,10 +3,10 @@
 ## Splash Page
 <img width="716" alt="image" src="https://github.com/lee2278/Pinterest-Clone/assets/53248578/a49f3625-dd7a-454c-8f5d-598fb4365149">
 
-## Sign-up Page
+## Sign-up Modal
 <img width="366" alt="image" src="https://github.com/lee2278/Pinterest-Clone/assets/53248578/199cca29-faa2-440f-bf46-11a255cc87fe">
 
-## Log-in Page
+## Log-in Modal
 <img width="457" alt="image" src="https://github.com/lee2278/Pinterest-Clone/assets/53248578/a8c6819d-fd06-4ac5-acfe-f3aae74e1373">
 
 ## View All Pins
