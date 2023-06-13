@@ -1,4 +1,25 @@
 # User Stories
+
+### Sign up
+As an unregistered and unauthorized user, I want be able to sign up as a user with a sign-up form.
+When I'm on the /signup page:
+* I'd like to be able to enter in my email, username, and password of my choice
+* Upon successful completion of the form with valid inputs, I would like to be logged in to the website so I can test out site functionality
+
+When I enter invalid data on the sign-up form:
+* I'd like to be notified of any validation errors.
+* I'd also like the form to stay pre-populated with the inputs that were valid aside from the password, so I can refill only the sections that had invalid entries
+
+### Log in
+As a registered and unauthorized users, I want to be able to log in to the website via a log in form.
+When I'm on the /login page:
+* I want to be able to enter my email and my password
+* Upon successful completion of the form with valid inputs, I would like to be logged in to the website so I can test out site functionality
+
+When I enter invalid data on the log-in form:
+* I'd like to be notified of any validation errors.
+* I'd also like the form to stay pre-populated with the inputs that were valid aside from the password, so I can refill only the sections that had invalid entries
+
 ### Create Pins
 As a logged in user, when I go to /pin-maker:
 * I want to be able to create a pin with a title, image and description.
