@@ -13,7 +13,7 @@ When I go to /username/created:
 
 ### Update Pins
 As a logged in user, when I go to /username/created:
-* I am able to see the pins I've created and upon clicking an edit button on a pin, I am able to update details or the image of that pin that I've created
+* I am able to see the pins I've created and upon clicking an edit button on a pin, I am able to update title or description of the pin I've created
 
 ### Delete Pins
 As a logged in user when I go to /username/pins:
