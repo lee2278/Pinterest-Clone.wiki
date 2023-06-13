@@ -21,7 +21,8 @@ When I enter invalid data on the log-in form:
 * I'd also like the form to stay pre-populated with the inputs that were valid aside from the password, so I can refill only the sections that had invalid entries
 
 ### Demo User
-As an unregistered and unauthorized user, I'd like to find a demo user button on the login page to allow me to visit the site as a guest without signing up or logging in
+As an unregistered and unauthorized user, I'd like to find a demo user button on the login page to allow me to visit the site as a guest without signing up or logging in.
+
 When I'm on the /login page:
 * Clicking on the Demo User button allows me to access to the site as a normal user.
 * By logging in as a Demo user I can test the site functionality without needing to enter any credentials.
