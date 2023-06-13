@@ -4,7 +4,7 @@
 Upon logging in:
   * Users can view all pins.
   * Users can create pins.
-  * Users can update the title, description or image of pins.
+  * Users can update the title, description, or board of the pin
   * Users can delete pins.
 
 ## 2. Boards
