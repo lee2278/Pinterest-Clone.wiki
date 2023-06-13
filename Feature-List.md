@@ -22,14 +22,21 @@ Upon logging in:
   * Users can delete their comment
 
 ## 4. Likes
-  * Users can like and unlike pins
+  * Users can give pins a like.
+  * Users can remove their previous likes
 
 # Future Features
 ## 5. Followings
   * Users can follow other users
+## 6. Profile
+  * Users can make a public profile page and introduce themselves and their interests.
+  * Users can update their profile page with an image or update their introductions.
+  * Users can view other users' public profile page
 
+# Bonus Features
 ## 6. Search Bar
   * Users can search for a particular topic and see pins related to that topic
-
+## 7. Web Socket Implementation to allow for messaging 
+  * Users can message people they are following or their own followers
  
 
