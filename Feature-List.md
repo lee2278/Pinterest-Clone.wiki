@@ -21,9 +21,12 @@ Upon logging in:
   * Users can update their comment.
   * Users can delete their comment
 
-## 4. Likes
-  * Users can give pins a like.
-  * Users can remove their previous likes
+## 4. Saves
+Upon logging in:
+  * Users can save pins
+  * Users can see all their saved pins
+  * Users can remove saved pins
+
 
 # Future Features
 
